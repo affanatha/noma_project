@@ -20,3 +20,13 @@
 ### 4. Masalah dari hasil AI dan perbaikannya
 - Beberapa nama ikon MUI tidak ditemukan sehingga perlu disesuaikan dengan nama ikon yang tersedia.
 - Beberapa gambar asset sudah memiliki teks bawaan sehingga pendekatan tampilannya perlu disesuaikan menggunakan komponen HTML dan MUI.
+
+### 5. Proses pengerjaan
+
+- Melakukan analisis desain NOMA Studio sebagai acuan pembuatan website.
+- Menggunakan bantuan AI melalui chat untuk proses implementasi.
+- Menggunakan React, Vite, dan Material UI sebagai teknologi utama.
+- Melakukan perubahan manual pada judul Hero Section melalui VS Code.
+- Menggunakan Git dan GitHub untuk menyimpan serta memperbarui source code project.
+
+**Catatan:** MUI MCP dan Ponytail tidak digunakan dalam proses pengerjaan ini.
